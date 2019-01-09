@@ -1,7 +1,8 @@
 # authentication
 
-* This sample requires following permissions.
-  * 
+* This sample requires following IAM permissions.
+  * `Storage Object Creator`
+  * `Dataflow Worker`
 * authorize gcloud to access the Cloud Platform with Google user credentials
 
 ```
