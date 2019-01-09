@@ -1,13 +1,14 @@
-# credential
+# authentication
 
-* generate credential using the one of following options
+* This sample requires following permissions.
+  * 
 * authorize gcloud to access the Cloud Platform with Google user credentials
 
 ```
 $ gcloud auth login --brief
 ```
 
-* provide authentication credentials to your application code
+* Or provide authentication credentials to your application code
 
 ```
 $ export GOOGLE_APPLICATION_CREDENTIALS=/path/to/your-service-account.json
@@ -26,6 +27,6 @@ $ java -jar \
   target/scala-2.12/beam-scala-examples-assembly-1.0-SNAPSHOT.jar \
   --runner=DataflowRunner \
   --project=fr-stg-datalake \
-  --tempLocation=gs://[your-temporary-bucket] \
-  --output=gs://[your-output-bucket]
+  --tempLocation=gs://[your-temporary-bucket]/temp \
+  --output=gs://[your-output-bucket]/outpu
 ```
