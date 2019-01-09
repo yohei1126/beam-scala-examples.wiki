@@ -3,13 +3,7 @@
 * This sample requires following IAM permissions.
   * `Storage Object Creator`
   * `Dataflow Worker`
-* authorize gcloud to access the Cloud Platform with Google user credentials
-
-```
-$ gcloud auth login --brief
-```
-
-* Or provide authentication credentials to your application code
+* provide authentication credentials to your application code
 
 ```
 $ export GOOGLE_APPLICATION_CREDENTIALS=/path/to/your-service-account.json
