@@ -3,6 +3,7 @@
 * This sample requires following IAM permissions.
   * `Storage Object Creator`
   * `Dataflow Worker`
+  * `Viewer`
 * provide authentication credentials to your application code
 
 ```
@@ -19,9 +20,11 @@ $ sbt assembly
 
 ```
 $ java -jar \
-  target/scala-2.12/beam-scala-examples-assembly-1.0-SNAPSHOT.jar \
+  target/scala-2.12/beam-scala-examples-assembly-1.0-SNAPSHOT.jar  \
   --runner=DataflowRunner \
-  --project=fr-stg-datalake \
-  --tempLocation=gs://[your-temporary-bucket]/temp \
-  --output=gs://[your-output-bucket]/outpu
+  --project=your-project \
+  --tempLocation=gs://your-bucket/temp/ \
+  --bootstreapServers=host:port \
+  --destTable=project:dataset.table \
+  --streaming=true
 ```
