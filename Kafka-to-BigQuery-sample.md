@@ -46,5 +46,5 @@ $ java -jar \
   --destTable=project:dataset.table \
   --streaming=true \
   --update= \
-  --jobName=
+  --jobName=your-job-name
 ```
